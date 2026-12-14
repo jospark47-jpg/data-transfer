@@ -21,8 +21,9 @@ button{font:inherit;font-weight:700;font-size:15px;cursor:pointer;width:100%;min
 button:active{transform:translateY(1px)}
 #st{margin:14px 0 0;font-size:13.5px;color:rgba(244,239,230,.6);min-height:22px}
 #st.ok{color:#8fd6a4}
-ol{margin:0 0 14px;padding-inline-start:20px;color:rgba(244,239,230,.74);font-size:14.5px}
-li{margin-bottom:8px}
+.steps{margin:18px 0 14px}
+.steps p{margin:0 0 9px;font-size:14.5px;display:flex;gap:9px}
+.steps b{color:var(--gold);font-weight:700;flex:0 0 auto}
 </style>
 </head>
 <body>
@@ -31,11 +32,11 @@ li{margin-bottom:8px}
   <p>الجدول والمذاكرة والامتحانات بقوا في ملف واحد على جهازك، مش على النت. الصفحة دي موجودة لسبب واحد بس: تنزيل البيانات اللي كانت محفوظة في المتصفح ده.</p>
   <button type="button" id="dl">نزّل بياناتي</button>
   <p id="st"></p>
-  <ol>
-    <li>اضغط «نزّل بياناتي» وخلّي الملف ينزل.</li>
-    <li>افتح ملف الموقع اللي على تليفونك.</li>
-    <li>انزل لآخر الصفحة واضغط «استرجع من ملف»، واختار الملف اللي نزل.</li>
-  </ol>
+  <div class="steps">
+    <p><b>١</b> اضغط «نزّل بياناتي» وخلّي الملف ينزل.</p>
+    <p><b>٢</b> افتح ملف الموقع اللي على تليفونك.</p>
+    <p><b>٣</b> انزل لآخر الصفحة، اضغط «استرجع من ملف»، واختار الملف اللي نزل.</p>
+  </div>
   <p class="small">الصفحة دي مفيهاش أي مواعيد ولا صور ولا أسماء — بس زر تنزيل.</p>
 </main>
 <script>
